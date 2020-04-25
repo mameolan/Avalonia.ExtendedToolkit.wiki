@@ -2,10 +2,7 @@ Welcome to the Avalonia.ExtendedToolkit wiki!
 
 In this wiki we want to show which Controls and Helper Functions are available.
 
-
-
-- Buttons
-
+- **Buttons**
   - DropDownButton
   - MetroButton
   - MetroCheckBox
@@ -14,70 +11,41 @@ In this wiki we want to show which Controls and Helper Functions are available.
   - SquareButton
   - Tile
 
-  
-
-- Complex Controls
-
+- **Complex Controls**
   - BreadcrumbBar
-
   - ExplorerBar
-
   - Flyout
-
   - HamburgerMenu
-
   - OutlookBar
-
   - PropertyGrid
-
   - Wizard
 
-    
-
-- Progress Controls
+- **Progress Controls**
   - BusyIndicator
   - ProgressRing
 
-
-
-- Metro Controls
-
+- **Metro Controls**
   - MetroContentControl
-
   - MetroThumb
-
   - MetroWindow
-
   - WindowCommands
-
   - MetroHeader
 
-    
-
-- ContentControls
-
+- **ContentControls**
   - Badged
   - ContentControlEx
   - GroupBox
   - TransitioningContentControl
 
-
-
-- Style Extended Controls
-  
+- **Style Extended Controls**
   - AeroChrome
   - ClipBorder
   - Image
-  
   - Underline
 
-
-
-- Panels
+- **Panels**
   - SplitView
 
-
-
-- Toggle Control
+- **Toggle Control**
   - ToggleSwitch
 

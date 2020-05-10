@@ -32,11 +32,11 @@ In this wiki we want to show which Controls and Helper Functions are available.
   - MetroHeader
 
 - **ContentControls**
-  - Badged
+  - [Badged](Controls.Baged.md)
   - ContentControlEx
   - GroupBox
   - TransitioningContentControl
-
+  
 - **Style Extended Controls**
   - AeroChrome
   - ClipBorder
@@ -44,8 +44,10 @@ In this wiki we want to show which Controls and Helper Functions are available.
   - Underline
 
 - **Panels**
-  - SplitView
-
+  
+- SplitView
+  
 - **Toggle Control**
+  
   - ToggleSwitch
 

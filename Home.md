@@ -27,7 +27,7 @@ In this wiki we want to show which Controls and Helper Functions are available.
   - Wizard
 
 - **Progress Controls**
-  - BusyIndicator
+  - [BusyIndicator](Controls.BusyIndicator.md)
   - ProgressRing
 
 - **Metro Controls**

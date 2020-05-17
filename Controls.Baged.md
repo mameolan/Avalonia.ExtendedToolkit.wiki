@@ -6,8 +6,8 @@
 Badge is a controls which surrounds the content with a badge.
 
 #### Original Author(s)
-[MahApps Toolkit](https://github.com/MahApps/MahApps.Metro)
-[ControlzEx](https://github.com/ControlzEx/ControlzEx)
+- [MahApps Toolkit](https://github.com/MahApps/MahApps.Metro)
+- [ControlzEx](https://github.com/ControlzEx/ControlzEx)
 
 #### Status of implementation
 Done.
@@ -15,7 +15,7 @@ Done.
 #### Example
 ```xaml
 <Controls:Badged Badge="Message">
-     <Button Content="Press Me"/>
+     <Controls:MetroButton Content="Press Me"/>
 </Controls:Badged>
 ```
 

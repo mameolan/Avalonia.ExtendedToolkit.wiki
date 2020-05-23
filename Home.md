@@ -27,7 +27,7 @@ In this wiki we want to show which Controls and Helper Functions are available.
   - Wizard
 
 - **Progress Controls**
-  - [BusyIndicator](Controls.BusyIndicator.md)
+  - [BusyIndicator](./Controls.BusyIndicator.md)
   - ProgressRing
 
 - **Metro Controls**
@@ -38,7 +38,7 @@ In this wiki we want to show which Controls and Helper Functions are available.
   - MetroHeader
 
 - **ContentControls**
-  - [Badged](Controls.Baged.md)
+  - [Badged](./Controls.Baged.md)
   - ContentControlEx
   - GroupBox
   - TransitioningContentControl
